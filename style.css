@@ -1,0 +1,479 @@
+/* ===========================
+        Josh Comeau Reset
+=========================== */
+
+*,
+*::before,
+*::after{
+    box-sizing:border-box;
+}
+
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+}
+
+img,
+picture,
+video,
+canvas,
+svg{
+    display:block;
+    max-width:100%;
+}
+
+input,
+button,
+textarea,
+select{
+    font:inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    overflow-wrap:break-word;
+}
+
+/* ===========================
+        Main Styling
+=========================== */
+
+body{
+
+    font-family:Inter,"Segoe UI",sans-serif;
+
+    background:#f3f5f9;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+
+    color:#1f2937;
+
+}
+
+/* ===========================
+      Main Container
+=========================== */
+
+.library-container{
+
+    width:min(1450px,100%);
+    height:88vh;
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+/* ===========================
+      Library Table
+=========================== */
+
+.library-table{
+
+    flex:3;
+
+    display:block;
+
+    border-collapse:collapse;
+
+    background:#ffffff;
+
+    border-radius:14px;
+
+    overflow:hidden;
+
+    border:1px solid #e5e7eb;
+
+    box-shadow:
+        0 10px 30px rgba(15,23,42,.08);
+
+}
+
+/* Header */
+
+.library-table thead{
+
+    display:table;
+
+    width:100%;
+
+    table-layout:fixed;
+
+}
+
+/* Scrollable Body */
+
+.library-table tbody{
+
+    display:block;
+
+    max-height:76vh;
+
+    overflow-y:auto;
+
+}
+
+/* Full Width Rows */
+
+.library-table tbody tr{
+
+    display:table;
+
+    width:100%;
+
+    table-layout:fixed;
+
+    transition:.2s;
+
+}
+
+.library-table tbody tr:hover{
+
+    background:#f8fafc;
+
+}
+
+/* Header Cells */
+
+.library-table th{
+
+    background:#111827;
+
+    color:#ffffff;
+
+    font-weight:600;
+
+    letter-spacing:.3px;
+
+    padding:18px;
+
+    font-size:15px;
+
+}
+
+/* Table Cells */
+
+.library-table td{
+
+    padding:18px;
+
+    text-align:center;
+
+    color:#374151;
+
+    border-bottom:1px solid #edf2f7;
+
+}
+
+/* Scrollbar */
+
+.library-table tbody::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.library-table tbody::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+.library-table tbody::-webkit-scrollbar-thumb{
+
+    background:#cbd5e1;
+
+    border-radius:20px;
+
+}
+
+.library-table tbody::-webkit-scrollbar-thumb:hover{
+
+    background:#94a3b8;
+
+}
+
+/* ===========================
+        Form Card
+=========================== */
+
+.book-form{
+
+    flex:1;
+
+    background:#ffffff;
+
+    border-radius:14px;
+
+    border:1px solid #e5e7eb;
+
+    padding:35px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    gap:28px;
+
+    box-shadow:
+        0 10px 30px rgba(15,23,42,.08);
+
+}
+
+/* ===========================
+        Input Group
+=========================== */
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+}
+
+.input-group label{
+
+    color:#374151;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+.input-group input{
+
+    width:100%;
+
+    padding:14px 16px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:10px;
+
+    outline:none;
+
+    transition:.25s;
+
+    background:#ffffff;
+
+}
+
+.input-group input::placeholder{
+
+    color:#9ca3af;
+
+}
+
+.input-group input:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:
+        0 0 0 4px rgba(37,99,235,.12);
+
+}
+
+/* ===========================
+        Button
+=========================== */
+
+.add-book-btn{
+
+    margin-top:10px;
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.add-book-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+.add-book-btn:active{
+
+    transform:scale(.98);
+
+}
+
+/* ===========================
+      Responsive
+=========================== */
+
+@media (max-width:1100px){
+
+    .library-container{
+
+        flex-direction:column;
+
+        height:auto;
+
+    }
+
+    .library-table{
+
+        width:100%;
+
+    }
+
+    .library-table tbody{
+
+        max-height:450px;
+
+    }
+
+}
+
+/* Toggle Switch */
+
+.switch{
+
+    position:relative;
+
+    display:inline-block;
+
+    width:52px;
+
+    height:28px;
+
+}
+
+.switch input{
+
+    opacity:0;
+
+    width:0;
+
+    height:0;
+
+}
+
+.slider{
+
+    position:absolute;
+
+    inset:0;
+
+    cursor:pointer;
+
+    background:#d1d5db;
+
+    border-radius:999px;
+
+    transition:.3s;
+
+}
+
+.slider::before{
+
+    content:"";
+
+    position:absolute;
+
+    height:22px;
+
+    width:22px;
+
+    left:3px;
+
+    top:3px;
+
+    background:white;
+
+    border-radius:50%;
+
+    transition:.3s;
+
+    box-shadow:0 2px 6px rgba(0,0,0,.15);
+
+}
+
+.switch input:checked + .slider{
+
+    background:#22c55e;
+
+}
+
+.switch input:checked + .slider::before{
+
+    transform:translateX(24px);
+
+}
+
+/* Remove Button */
+
+.remove-btn{
+
+    padding:8px 16px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#dc2626;
+
+    color:#ffffff;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.remove-btn:hover{
+
+    background:#b91c1c;
+
+}
+
+.remove-btn:active{
+
+    transform:scale(.96);
+
+}
