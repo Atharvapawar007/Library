@@ -25,62 +25,22 @@
         </thead>
 
         <tbody>
-
-            <tr>
-                <td>1234</td>
-                <td>The Odyssey</td>
-                <td>Homer</td>
-                <td>
-                    <label class="switch">
-                        <input type="checkbox">
-                        <span class="slider"></span>
-                    </label>
-                </td>
-                <td>
-                    <button class="remove-btn">Remove</button>
-                </td>
-            </tr>
-
-            <tr>
-                <td>1234</td>
-                <td>The Odyssey</td>
-                <td>Homer</td>
-                <td>
-                    <label class="switch">
-                        <input type="checkbox">
-                        <span class="slider"></span>
-                    </label>
-                </td>
-                <td>
-                    <button class="remove-btn">Remove</button>
-                </td>
-            </tr>
-
         </tbody>
 
     </table>
-
-    <div class="book-form">
-
-        <div class="input-group">
+    <dialog>
+        <form action="#">
+            <label for="bookName">Book Name</label>
+            <input type="text" id="bookName" name="bookName" autofocus>
 
             <label for="authorName">Author Name</label>
-            <input type="text" name="authorName" id="authorName">
+            <input type="text" id="authorName" name="authorName">
 
-        </div>
-
-        <div class="input-group">
-
-            <label for="bookName">Book Name</label>
-            <input type="text" name="bookName" id="bookName">
-
-        </div>
-
-        <button class="add-book-btn">
-            Add Book
-        </button>
-
-    </div>
+            <button type="submit" id="addBook">Add Book</button>
+            <button type="button" id="close">Close</button>
+        </form>
+    </dialog>
+    <button id="newBook">New Book</button>
 
 </div>
 

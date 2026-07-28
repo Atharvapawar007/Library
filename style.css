@@ -1,144 +1,74 @@
-/* ===========================
-        Josh Comeau Reset
-=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
 
-*,
-*::before,
-*::after{
-    box-sizing:border-box;
-}
+/* ---------- Reset ---------- */
 
 *{
     margin:0;
     padding:0;
+    box-sizing:border-box;
 }
 
 body{
-    line-height:1.5;
-    -webkit-font-smoothing:antialiased;
-}
-
-img,
-picture,
-video,
-canvas,
-svg{
-    display:block;
-    max-width:100%;
-}
-
-input,
-button,
-textarea,
-select{
-    font:inherit;
-}
-
-p,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6{
-    overflow-wrap:break-word;
-}
-
-/* ===========================
-        Main Styling
-=========================== */
-
-body{
-
-    font-family:Inter,"Segoe UI",sans-serif;
-
-    background:#f3f5f9;
-
-    min-height:100vh;
-
-    display:flex;
-    justify-content:center;
-    align-items:center;
-
-    padding:40px;
-
+    font-family:'Roboto',sans-serif;
+    background:#f4f6f8;
     color:#1f2937;
-
 }
 
-/* ===========================
-      Main Container
-=========================== */
+/* ---------- Layout ---------- */
 
 .library-container{
 
-    width:min(1450px,100%);
-    height:88vh;
-
-    display:flex;
-
-    gap:30px;
+    width:min(1000px,90%);
+    margin:50px auto;
 
 }
 
-/* ===========================
-      Library Table
-=========================== */
+/* ---------- Table ---------- */
 
 .library-table{
 
-    flex:3;
-
-    display:block;
-
+    width:100%;
     border-collapse:collapse;
 
-    background:#ffffff;
+    background:#fff;
 
-    border-radius:14px;
+    border-radius:10px;
 
     overflow:hidden;
 
-    border:1px solid #e5e7eb;
-
-    box-shadow:
-        0 10px 30px rgba(15,23,42,.08);
+    box-shadow:0 4px 16px rgba(0,0,0,.08);
 
 }
-
-/* Header */
 
 .library-table thead{
 
-    display:table;
+    background:#1e3a8a;
 
-    width:100%;
-
-    table-layout:fixed;
+    color:#fff;
 
 }
 
-/* Scrollable Body */
+.library-table th{
 
-.library-table tbody{
+    padding:18px;
 
-    display:block;
+    font-size:15px;
 
-    max-height:76vh;
-
-    overflow-y:auto;
+    font-weight:500;
 
 }
 
-/* Full Width Rows */
+.library-table td{
+
+    padding:18px;
+
+    text-align:center;
+
+    border-bottom:1px solid #ececec;
+
+}
 
 .library-table tbody tr{
-
-    display:table;
-
-    width:100%;
-
-    table-layout:fixed;
 
     transition:.2s;
 
@@ -150,223 +80,13 @@ body{
 
 }
 
-/* Header Cells */
+.library-table tbody tr:last-child td{
 
-.library-table th{
-
-    background:#111827;
-
-    color:#ffffff;
-
-    font-weight:600;
-
-    letter-spacing:.3px;
-
-    padding:18px;
-
-    font-size:15px;
+    border-bottom:none;
 
 }
 
-/* Table Cells */
-
-.library-table td{
-
-    padding:18px;
-
-    text-align:center;
-
-    color:#374151;
-
-    border-bottom:1px solid #edf2f7;
-
-}
-
-/* Scrollbar */
-
-.library-table tbody::-webkit-scrollbar{
-
-    width:8px;
-
-}
-
-.library-table tbody::-webkit-scrollbar-track{
-
-    background:transparent;
-
-}
-
-.library-table tbody::-webkit-scrollbar-thumb{
-
-    background:#cbd5e1;
-
-    border-radius:20px;
-
-}
-
-.library-table tbody::-webkit-scrollbar-thumb:hover{
-
-    background:#94a3b8;
-
-}
-
-/* ===========================
-        Form Card
-=========================== */
-
-.book-form{
-
-    flex:1;
-
-    background:#ffffff;
-
-    border-radius:14px;
-
-    border:1px solid #e5e7eb;
-
-    padding:35px;
-
-    display:flex;
-
-    flex-direction:column;
-
-    justify-content:center;
-
-    gap:28px;
-
-    box-shadow:
-        0 10px 30px rgba(15,23,42,.08);
-
-}
-
-/* ===========================
-        Input Group
-=========================== */
-
-.input-group{
-
-    display:flex;
-
-    flex-direction:column;
-
-    gap:8px;
-
-}
-
-.input-group label{
-
-    color:#374151;
-
-    font-size:14px;
-
-    font-weight:600;
-
-}
-
-.input-group input{
-
-    width:100%;
-
-    padding:14px 16px;
-
-    border:1px solid #d1d5db;
-
-    border-radius:10px;
-
-    outline:none;
-
-    transition:.25s;
-
-    background:#ffffff;
-
-}
-
-.input-group input::placeholder{
-
-    color:#9ca3af;
-
-}
-
-.input-group input:focus{
-
-    border-color:#2563eb;
-
-    box-shadow:
-        0 0 0 4px rgba(37,99,235,.12);
-
-}
-
-/* ===========================
-        Button
-=========================== */
-
-.add-book-btn{
-
-    margin-top:10px;
-
-    width:100%;
-
-    padding:15px;
-
-    border:none;
-
-    border-radius:10px;
-
-    background:#2563eb;
-
-    color:#ffffff;
-
-    font-size:16px;
-
-    font-weight:600;
-
-    cursor:pointer;
-
-    transition:.25s;
-
-}
-
-.add-book-btn:hover{
-
-    background:#1d4ed8;
-
-}
-
-.add-book-btn:active{
-
-    transform:scale(.98);
-
-}
-
-/* ===========================
-      Responsive
-=========================== */
-
-@media (max-width:1100px){
-
-    .library-container{
-
-        flex-direction:column;
-
-        height:auto;
-
-    }
-
-    .library-table{
-
-        width:100%;
-
-    }
-
-    .library-table tbody{
-
-        max-height:450px;
-
-    }
-
-}
-
-/* Toggle Switch */
+/* ---------- Toggle ---------- */
 
 .switch{
 
@@ -374,19 +94,15 @@ body{
 
     display:inline-block;
 
-    width:52px;
+    width:42px;
 
-    height:28px;
+    height:22px;
 
 }
 
 .switch input{
 
-    opacity:0;
-
-    width:0;
-
-    height:0;
+    display:none;
 
 }
 
@@ -396,13 +112,13 @@ body{
 
     inset:0;
 
+    background:#cfd4dc;
+
+    border-radius:20px;
+
     cursor:pointer;
 
-    background:#d1d5db;
-
-    border-radius:999px;
-
-    transition:.3s;
+    transition:.25s;
 
 }
 
@@ -412,57 +128,87 @@ body{
 
     position:absolute;
 
-    height:22px;
+    width:16px;
 
-    width:22px;
+    height:16px;
 
     left:3px;
 
     top:3px;
 
-    background:white;
+    background:#fff;
 
     border-radius:50%;
 
-    transition:.3s;
-
-    box-shadow:0 2px 6px rgba(0,0,0,.15);
+    transition:.25s;
 
 }
 
 .switch input:checked + .slider{
 
-    background:#22c55e;
+    background:#2563eb;
 
 }
 
 .switch input:checked + .slider::before{
 
-    transform:translateX(24px);
+    transform:translateX(20px);
 
 }
 
-/* Remove Button */
+/* ---------- Buttons ---------- */
 
-.remove-btn{
-
-    padding:8px 16px;
+#newBook,
+#addBook{
 
     border:none;
 
-    border-radius:8px;
+    background:#2563eb;
 
-    background:#dc2626;
+    color:#fff;
 
-    color:#ffffff;
+    padding:12px 22px;
 
-    font-size:14px;
+    border-radius:6px;
 
-    font-weight:600;
+    font-size:15px;
 
     cursor:pointer;
 
-    transition:.25s;
+    transition:.2s;
+
+}
+
+#newBook{
+
+    display:block;
+
+    margin:25px auto 0;
+
+}
+
+#newBook:hover,
+#addBook:hover{
+
+    background:#1d4ed8;
+
+}
+
+.remove-btn{
+
+    border:none;
+
+    background:#dc2626;
+
+    color:#fff;
+
+    padding:8px 14px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    transition:.2s;
 
 }
 
@@ -472,8 +218,157 @@ body{
 
 }
 
+#close{
+
+    border:none;
+
+    background:#e5e7eb;
+
+    color:#374151;
+
+    padding:12px 22px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+#close:hover{
+
+    background:#d1d5db;
+
+}
+
+/* ---------- Dialog ---------- */
+
+dialog{
+
+    margin:auto;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:30px;
+
+    width:360px;
+
+    box-shadow:0 12px 40px rgba(0,0,0,.2);
+
+}
+
+dialog::backdrop{
+
+    background:rgba(0,0,0,.35);
+
+}
+
+dialog form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+
+}
+
+dialog label{
+
+    font-size:14px;
+
+    font-weight:500;
+
+}
+
+dialog input{
+
+    padding:11px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:6px;
+
+    outline:none;
+
+}
+
+dialog input:focus{
+
+    border-color:#2563eb;
+
+}
+
+dialog button{
+
+    margin-top:8px;
+
+}
+
+/* Toggle Switch */
+
+.switch{
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+}
+
+.switch input{
+    display: none;
+}
+
+.slider{
+    position: absolute;
+    inset: 0;
+    background: #cfd8dc;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slider::before{
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 3px;
+    top: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+.switch input:checked + .slider{
+    background: #1a73e8;
+}
+
+.switch input:checked + .slider::before{
+    transform: translateX(20px);
+}
+
+/* Remove Button */
+
+.remove-btn{
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #dc3545;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.remove-btn:hover{
+    background: #bb2d3b;
+}
+
 .remove-btn:active{
-
-    transform:scale(.96);
-
+    background: #a52834;
 }
