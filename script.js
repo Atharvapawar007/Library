@@ -35,12 +35,13 @@ addBookButton.addEventListener("click", (event) => {
 // Library array
 const myLibrary = [];
 
-// Book constructor
-function Book(bookName, author) {
-  // the constructor...
-  this.bookID = crypto.randomUUID();
-  this.bookName = bookName;
-  this.author = author;
+//Book Class
+class Book{
+  constructor(bookName, author){
+    this.bookID = crypto.randomUUID();
+    this.bookName = bookName;
+    this.author = author;
+  }
 }
 
 // addBookToLibrary()

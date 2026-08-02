@@ -10,39 +10,85 @@
 </head>
 <body>
 
-<div class="library-container">
+    <div class="background"></div>
 
-    <table class="library-table">
+    <div class="library-container">
 
-        <thead>
-            <tr>
-                <th>Book ID</th>
-                <th>Book Name</th>
-                <th>Author</th>
-                <th>Read Status</th>
-                <th>Remove</th>
-            </tr>
-        </thead>
+        <header class="hero">
 
-        <tbody>
-        </tbody>
+            <div class="hero-text">
+                <h1>📚 My Library</h1>
+                <p>Keep track of every book in your personal collection.</p>
+            </div>
 
-    </table>
-    <dialog>
-        <form action="#">
-            <label for="bookName">Book Name</label>
-            <input type="text" id="bookName" name="bookName" autofocus>
+            <button id="newBook">+ Add Book</button>
 
-            <label for="authorName">Author Name</label>
-            <input type="text" id="authorName" name="authorName">
+        </header>
 
-            <button type="submit" id="addBook">Add Book</button>
-            <button type="button" id="close">Close</button>
-        </form>
-    </dialog>
-    <button id="newBook">New Book</button>
+        <div class="table-card">
 
-</div>
+            <table class="library-table">
+
+                <thead>
+
+                    <tr>
+                        <th>ID</th>
+                        <th>Book</th>
+                        <th>Author</th>
+                        <th>Status</th>
+                        <th>Remove</th>
+                    </tr>
+
+                </thead>
+
+                <tbody></tbody>
+
+            </table>
+
+        </div>
+
+        <dialog>
+
+            <form action="#">
+
+                <h2>Add New Book</h2>
+
+                <label for="bookName">Book Name</label>
+                <input
+                    type="text"
+                    id="bookName"
+                    name="bookName"
+                    placeholder="Atomic Habits"
+                    autofocus
+                >
+
+                <label for="authorName">Author Name</label>
+                <input
+                    type="text"
+                    id="authorName"
+                    name="authorName"
+                    placeholder="James Clear"
+                >
+
+                <div class="dialog-buttons">
+
+                    <button type="submit" id="addBook">
+                        Add Book
+                    </button>
+
+                    <button type="button" id="close">
+                        Cancel
+                    </button>
+
+                </div>
+
+            </form>
+
+        </dialog>
+
+    </div>
+
+</body>
 
 </body>
 </html>

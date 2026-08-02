@@ -1,6 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
-/* ---------- Reset ---------- */
+/* ===========================
+   RESET
+=========================== */
 
 *{
     margin:0;
@@ -9,84 +11,354 @@
 }
 
 body{
-    font-family:'Roboto',sans-serif;
-    background:#f4f6f8;
-    color:#1f2937;
+
+    font-family:'Inter',sans-serif;
+
+    min-height:100vh;
+
+    color:#f8fafc;
+
+    background:
+    radial-gradient(circle at top left,#0f172a 0%,#09090b 45%),
+    radial-gradient(circle at bottom right,#0a0f1e 0%,#050505 70%);
+
 }
 
-/* ---------- Layout ---------- */
+/* ===========================
+   LAYOUT
+=========================== */
 
 .library-container{
 
-    width:min(1000px,90%);
+    width:min(1200px,92%);
     margin:50px auto;
 
 }
 
-/* ---------- Table ---------- */
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:35px;
+
+    gap:30px;
+    flex-wrap:wrap;
+
+}
+
+.hero h1{
+
+    font-size:48px;
+
+    font-weight:700;
+
+    letter-spacing:-1px;
+
+}
+
+.hero p{
+
+    margin-top:8px;
+
+    color:#94a3b8;
+
+    font-size:17px;
+
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.table-card{
+
+    background:#111315;
+
+    border:1px solid #23262d;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.55);
+
+}
+
+/* ===========================
+   TABLE
+=========================== */
 
 .library-table{
 
     width:100%;
     border-collapse:collapse;
 
-    background:#fff;
-
-    border-radius:10px;
-
-    overflow:hidden;
-
-    box-shadow:0 4px 16px rgba(0,0,0,.08);
-
 }
 
 .library-table thead{
 
-    background:#1e3a8a;
-
-    color:#fff;
+    background:#18181b;
 
 }
 
 .library-table th{
 
-    padding:18px;
+    padding:22px;
+
+    color:#22c55e;
+
+    font-weight:600;
 
     font-size:15px;
 
-    font-weight:500;
+    letter-spacing:.5px;
+
+    text-transform:uppercase;
 
 }
 
 .library-table td{
 
-    padding:18px;
+    padding:22px;
 
     text-align:center;
 
-    border-bottom:1px solid #ececec;
+    border-top:1px solid #23262d;
+
+    color:#e5e7eb;
 
 }
 
 .library-table tbody tr{
 
-    transition:.2s;
+    transition:.25s;
 
 }
 
 .library-table tbody tr:hover{
 
-    background:#f8fafc;
+    background:#17191d;
 
 }
 
-.library-table tbody tr:last-child td{
+.library-table tbody tr:hover td{
 
-    border-bottom:none;
+    color:white;
 
 }
 
-/* ---------- Toggle ---------- */
+/* ===========================
+   BUTTONS
+=========================== */
+
+#newBook,
+#addBook{
+
+    border:none;
+
+    padding:14px 24px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:white;
+
+    background:#1DB954;
+
+    transition:.2s;
+
+    box-shadow:
+    0 0 18px rgba(29,185,84,.35);
+
+}
+
+#newBook:hover,
+#addBook:hover{
+
+    transform:translateY(-2px);
+
+    background:#1ed760;
+
+    box-shadow:
+    0 0 25px rgba(30,215,96,.55);
+
+}
+
+#newBook:active,
+#addBook:active{
+
+    transform:scale(.96);
+
+}
+
+.remove-btn{
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    background:#dc2626;
+
+    color:white;
+
+    transition:.2s;
+
+}
+
+.remove-btn:hover{
+
+    background:#ef4444;
+
+    box-shadow:
+    0 0 18px rgba(239,68,68,.4);
+
+}
+
+#close{
+
+    border:none;
+
+    padding:14px 24px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    background:#27272a;
+
+    color:white;
+
+    transition:.2s;
+
+}
+
+#close:hover{
+
+    background:#3f3f46;
+
+}
+
+/* ===========================
+   DIALOG
+=========================== */
+
+dialog{
+
+    margin:auto;
+
+    border:none;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    width:min(420px,90vw);
+
+    background:#101214;
+
+    color:white;
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.75);
+
+}
+
+dialog::backdrop{
+
+    background:rgba(0,0,0,.75);
+
+    backdrop-filter:blur(4px);
+
+}
+
+dialog form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+}
+
+dialog h2{
+
+    margin-bottom:10px;
+
+    text-align:center;
+
+    color:#22c55e;
+
+}
+
+dialog label{
+
+    color:#d1d5db;
+
+    font-weight:500;
+
+}
+
+dialog input{
+
+    padding:14px;
+
+    border-radius:10px;
+
+    border:1px solid #333;
+
+    background:#1b1d21;
+
+    color:white;
+
+    font-size:15px;
+
+    transition:.2s;
+
+}
+
+dialog input:focus{
+
+    outline:none;
+
+    border-color:#1DB954;
+
+    box-shadow:
+    0 0 0 3px rgba(29,185,84,.15);
+
+}
+
+.dialog-buttons{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-top:10px;
+
+}
+
+/* ===========================
+   TOGGLE
+=========================== */
 
 .switch{
 
@@ -94,9 +366,9 @@ body{
 
     display:inline-block;
 
-    width:42px;
+    width:52px;
 
-    height:22px;
+    height:28px;
 
 }
 
@@ -112,9 +384,9 @@ body{
 
     inset:0;
 
-    background:#cfd4dc;
+    background:#3f3f46;
 
-    border-radius:20px;
+    border-radius:999px;
 
     cursor:pointer;
 
@@ -128,15 +400,15 @@ body{
 
     position:absolute;
 
-    width:16px;
+    width:22px;
 
-    height:16px;
+    height:22px;
 
     left:3px;
 
     top:3px;
 
-    background:#fff;
+    background:white;
 
     border-radius:50%;
 
@@ -146,229 +418,67 @@ body{
 
 .switch input:checked + .slider{
 
-    background:#2563eb;
+    background:#1DB954;
+
+    box-shadow:
+    0 0 18px rgba(29,185,84,.55);
 
 }
 
 .switch input:checked + .slider::before{
 
-    transform:translateX(20px);
+    transform:translateX(24px);
 
 }
 
-/* ---------- Buttons ---------- */
+/* ===========================
+   SCROLLBAR
+=========================== */
 
-#newBook,
-#addBook{
+::-webkit-scrollbar{
 
-    border:none;
-
-    background:#2563eb;
-
-    color:#fff;
-
-    padding:12px 22px;
-
-    border-radius:6px;
-
-    font-size:15px;
-
-    cursor:pointer;
-
-    transition:.2s;
+    width:10px;
 
 }
 
-#newBook{
+::-webkit-scrollbar-thumb{
 
-    display:block;
+    background:#333;
 
-    margin:25px auto 0;
-
-}
-
-#newBook:hover,
-#addBook:hover{
-
-    background:#1d4ed8;
+    border-radius:20px;
 
 }
 
-.remove-btn{
+::-webkit-scrollbar-thumb:hover{
 
-    border:none;
-
-    background:#dc2626;
-
-    color:#fff;
-
-    padding:8px 14px;
-
-    border-radius:5px;
-
-    cursor:pointer;
-
-    transition:.2s;
+    background:#1DB954;
 
 }
 
-.remove-btn:hover{
+/* ===========================
+   RESPONSIVE
+=========================== */
 
-    background:#b91c1c;
+@media(max-width:900px){
 
-}
+    .hero{
 
-#close{
+        flex-direction:column;
 
-    border:none;
+        text-align:center;
 
-    background:#e5e7eb;
+    }
 
-    color:#374151;
+    .table-card{
 
-    padding:12px 22px;
+        overflow-x:auto;
 
-    border-radius:6px;
+    }
 
-    cursor:pointer;
+    .library-table{
 
-    transition:.2s;
+        min-width:700px;
 
-}
+    }
 
-#close:hover{
-
-    background:#d1d5db;
-
-}
-
-/* ---------- Dialog ---------- */
-
-dialog{
-
-    margin:auto;
-
-    border:none;
-
-    border-radius:10px;
-
-    padding:30px;
-
-    width:360px;
-
-    box-shadow:0 12px 40px rgba(0,0,0,.2);
-
-}
-
-dialog::backdrop{
-
-    background:rgba(0,0,0,.35);
-
-}
-
-dialog form{
-
-    display:flex;
-
-    flex-direction:column;
-
-    gap:14px;
-
-}
-
-dialog label{
-
-    font-size:14px;
-
-    font-weight:500;
-
-}
-
-dialog input{
-
-    padding:11px;
-
-    border:1px solid #d1d5db;
-
-    border-radius:6px;
-
-    outline:none;
-
-}
-
-dialog input:focus{
-
-    border-color:#2563eb;
-
-}
-
-dialog button{
-
-    margin-top:8px;
-
-}
-
-/* Toggle Switch */
-
-.switch{
-    position: relative;
-    display: inline-block;
-    width: 44px;
-    height: 24px;
-}
-
-.switch input{
-    display: none;
-}
-
-.slider{
-    position: absolute;
-    inset: 0;
-    background: #cfd8dc;
-    border-radius: 999px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.slider::before{
-    content: "";
-    position: absolute;
-    width: 18px;
-    height: 18px;
-    left: 3px;
-    top: 3px;
-    background: white;
-    border-radius: 50%;
-    transition: 0.3s;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.3);
-}
-
-.switch input:checked + .slider{
-    background: #1a73e8;
-}
-
-.switch input:checked + .slider::before{
-    transform: translateX(20px);
-}
-
-/* Remove Button */
-
-.remove-btn{
-    padding: 8px 16px;
-    border: none;
-    border-radius: 6px;
-    background: #dc3545;
-    color: #ffffff;
-    font-size: 14px;
-    font-weight: 500;
-    cursor: pointer;
-    transition: background 0.2s ease;
-}
-
-.remove-btn:hover{
-    background: #bb2d3b;
-}
-
-.remove-btn:active{
-    background: #a52834;
 }
